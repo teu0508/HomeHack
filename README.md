@@ -3,7 +3,7 @@
 This repository contains the full-stack application for our hackathon team.
 It is divided into frontend, backend, and database components.
 
-# Frontend
+# Frontend (other repo)
 
 The frontend is built using React
 
